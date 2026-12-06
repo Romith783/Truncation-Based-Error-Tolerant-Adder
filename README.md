@@ -62,6 +62,22 @@ The architectures are evaluated using:
 
 Refer to `Documentation/project_report.pdf` for detailed architecture descriptions, implementation methodology, simulation results, and performance comparisons.
 
+## Layout Implementation
+
+The physical circuit layout of the proposed adder architecture was designed using Cadence Virtuoso in 90 nm CMOS technology.
+
+The layout implementation illustrates the transistor-level realization and physical arrangement of the circuit.
+
+<p align="center">
+  <img src="Results/Layout_Virtuoso.png"
+       alt="16-bit Error-Tolerant Adder Layout"
+       width="850">
+</p>
+
+<p align="center">
+  <em>Figure: Layout implementation of the Error-Tolerant Adder using Cadence Virtuoso.</em>
+</p>
+
 ## Contributors
 
 - G. Romith
